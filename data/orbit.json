@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-04T21:09:00+09:00",
+  "updated": "2026-12-05T08:41:00+09:00",
   "projects": [
-    {
-      "name": "Today's Diet",
-      "orbit": 0,
-      "a0": 1.6,
-      "open": 2
-    },
-    {
-      "name": "Wedding Scan",
-      "orbit": 2,
-      "a0": 2,
-      "open": 5
-    },
-    {
-      "name": "OfficeClear",
-      "orbit": 3,
-      "a0": 4.3,
-      "open": 0
-    },
-    {
-      "name": "The Radar",
-      "orbit": 1,
-      "a0": 0.5,
-      "open": 1
-    },
     {
       "name": "SCAN",
       "orbit": 0,
@@ -32,13 +8,13 @@
       "open": 7
     },
     {
-      "name": "100owl",
-      "orbit": 0,
-      "a0": 0.3,
-      "open": 1
+      "name": "The Scan",
+      "orbit": 1,
+      "a0": 0.5,
+      "open": 0
     },
     {
-      "name": "Work Orbit",
+      "name": "AI Automation",
       "orbit": 1,
       "a0": 3.6,
       "open": 0
@@ -50,9 +26,15 @@
       "open": 2
     },
     {
-      "name": "Sisa Eco ver.en",
+      "name": "The Pin",
       "orbit": 2,
-      "a0": 3.6,
+      "a0": 2,
+      "open": 0
+    },
+    {
+      "name": "OfficeClear",
+      "orbit": 3,
+      "a0": 4.3,
       "open": 0
     },
     {
@@ -63,10 +45,10 @@
     }
   ],
   "briefing": [
-    "최근 일지 12.03 · 오피스클리어 iOS 출시·알뜰신잡 블로그 개설",
-    "진행 중 11건 · 할 일 5건 · 전체 완료 225/252",
-    "검수 대기 4건 · 제안서·발표 자료 법인 정보 반영 외",
-    "다음 마감 D+4 · 부모님 자서전(AI 전화 인터뷰 → 책 제작) 심층기획안 작성"
+    "최근 일지 없음",
+    "진행 중 0건 · 할 일 0건 · 전체 완료 0/0",
+    "검수 대기 0건",
+    "다음 마감 없음"
   ],
   "log": [
     {
