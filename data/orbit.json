@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-10T14:01:00+09:00",
+  "updated": "2026-12-10T16:16:00+09:00",
   "projects": [
     {
       "name": "Today's Diet",
       "orbit": 0,
       "a0": 1.6,
-      "open": 3
+      "open": 4
     },
     {
       "name": "Wedding Scan",
       "orbit": 2,
       "a0": 2,
-      "open": 10
+      "open": 11
     },
     {
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 0
+      "open": 1
     },
     {
       "name": "The Radar",
       "orbit": 1,
       "a0": 0.5,
-      "open": 1
+      "open": 2
     },
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 12
+      "open": 13
     },
     {
       "name": "100owl",
       "orbit": 0,
       "a0": 0.3,
-      "open": 4
+      "open": 5
     },
     {
       "name": "Work Orbit",
@@ -64,11 +64,16 @@
   ],
   "briefing": [
     "최근 일지 12.10 · 더레이더 — 사이트 4차 보완수정",
-    "진행 중 11건 · 할 일 11건 · 전체 완료 237/276",
+    "진행 중 11건 · 할 일 11건 · 전체 완료 238/283",
     "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 없음"
   ],
   "log": [
+    {
+      "date": "12.10",
+      "text": "전사 업무 현황 상시 유지 방식 선택 완료",
+      "who": "나"
+    },
     {
       "date": "12.10",
       "text": "[애플] Small Business Program 승인·1.0·이용권 상품 상태 확인 완료",
@@ -88,11 +93,6 @@
       "date": "12.10",
       "text": "[애플] SBP 15% 승인·전자상거래법 규정 준수 심사 결과 확인 완료",
       "who": "나"
-    },
-    {
-      "date": "12.10",
-      "text": "사이트 4차 보완수정 완료",
-      "who": "Claude"
     }
   ]
 }
