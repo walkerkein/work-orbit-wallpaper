@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T17:33:00+09:00",
+  "updated": "2026-12-10T18:10:00+09:00",
   "projects": [
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 13
+      "open": 14
     },
     {
       "name": "The Scan",
@@ -23,7 +23,7 @@
       "name": "New Ventures",
       "orbit": 2,
       "a0": 5.2,
-      "open": 2
+      "open": 4
     },
     {
       "name": "The Pin",
@@ -35,13 +35,13 @@
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 2
+      "open": 4
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 2
+      "open": 3
     }
   ],
   "briefing": [
@@ -80,19 +80,19 @@
     {
       "f": "1F",
       "name": "Media",
-      "open": 20,
+      "open": 23,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 17,
+      "open": 21,
       "blocked": 0
     },
     {
       "f": "3F",
       "name": "Project Hub",
-      "open": 3,
+      "open": 5,
       "blocked": 0
     },
     {
@@ -104,12 +104,12 @@
     {
       "f": "5F",
       "name": "HQ",
-      "open": 3,
+      "open": 6,
       "blocked": 0
     }
   ],
   "summary": {
-    "open": 43,
+    "open": 55,
     "blocked": 0,
     "review": 5,
     "mine": 27
