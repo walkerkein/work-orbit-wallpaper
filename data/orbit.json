@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T20:40:00+09:00",
+  "updated": "2026-12-10T20:55:00+09:00",
   "projects": [
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 8
+      "open": 9
     },
     {
       "name": "The Scan",
@@ -35,13 +35,13 @@
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 2
+      "open": 4
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 1
+      "open": 2
     }
   ],
   "briefing": [
@@ -50,6 +50,11 @@
     "다음 마감 D-DAY · [보고] 2027 사업계획 전사 취합안(1차)"
   ],
   "log": [
+    {
+      "date": "12.10",
+      "text": "[제안] 2027 성장 운영 방식(마케팅 수단 상시 발굴 + 목표 미달 시 대체 매출) 완료",
+      "who": "나"
+    },
     {
       "date": "12.10",
       "text": "[지시] 2027 사업계획 제출(달성 가능·목표 2단계) 완료",
@@ -69,30 +74,25 @@
       "date": "12.10",
       "text": "신한은행 관련 앱 개발 제안 완료",
       "who": "나"
-    },
-    {
-      "date": "12.10",
-      "text": "[지시] 2027 사업계획 제출(달성 가능·목표 2단계) 완료",
-      "who": "Claude"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 14,
+      "open": 17,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 12,
+      "open": 16,
       "blocked": 0
     },
     {
       "f": "3F",
       "name": "Project Hub",
-      "open": 2,
+      "open": 4,
       "blocked": 0
     },
     {
@@ -109,7 +109,7 @@
     }
   ],
   "summary": {
-    "open": 33,
+    "open": 42,
     "blocked": 0,
     "review": 6,
     "mine": 16
