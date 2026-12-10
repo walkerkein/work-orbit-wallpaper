@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-10T16:31:00+09:00",
+  "updated": "2026-12-10T16:51:00+09:00",
   "projects": [
-    {
-      "name": "Today's Diet",
-      "orbit": 0,
-      "a0": 1.6,
-      "open": 4
-    },
-    {
-      "name": "Wedding Scan",
-      "orbit": 2,
-      "a0": 2,
-      "open": 11
-    },
-    {
-      "name": "OfficeClear",
-      "orbit": 3,
-      "a0": 4.3,
-      "open": 2
-    },
-    {
-      "name": "The Radar",
-      "orbit": 1,
-      "a0": 0.5,
-      "open": 2
-    },
     {
       "name": "SCAN",
       "orbit": 0,
@@ -32,16 +8,16 @@
       "open": 13
     },
     {
-      "name": "100owl",
-      "orbit": 0,
-      "a0": 0.3,
-      "open": 5
+      "name": "The Scan",
+      "orbit": 1,
+      "a0": 0.5,
+      "open": 0
     },
     {
-      "name": "Work Orbit",
+      "name": "AI Automation",
       "orbit": 1,
       "a0": 3.6,
-      "open": 1
+      "open": 0
     },
     {
       "name": "New Ventures",
@@ -50,10 +26,16 @@
       "open": 2
     },
     {
-      "name": "Sisa Eco ver.en",
+      "name": "The Pin",
       "orbit": 2,
-      "a0": 3.6,
-      "open": 1
+      "a0": 2,
+      "open": 0
+    },
+    {
+      "name": "OfficeClear",
+      "orbit": 3,
+      "a0": 4.3,
+      "open": 2
     },
     {
       "name": "Senior Portal",
@@ -63,9 +45,9 @@
     }
   ],
   "briefing": [
-    "최근 일지 12.10 · 더레이더 — 사이트 4차 보완수정",
-    "진행 중 11건 · 할 일 11건 · 전체 완료 238/288",
-    "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
+    "최근 일지 없음",
+    "진행 중 0건 · 할 일 0건 · 전체 완료 0/0",
+    "검수 대기 0건",
     "다음 마감 없음"
   ],
   "log": [
