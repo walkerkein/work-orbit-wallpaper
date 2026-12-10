@@ -249,10 +249,10 @@ final class BuildingRenderer {
         text.setTextAlign(Paint.Align.LEFT);
         text.setTextSize(2.9f * u);
         text.setColor(CY);
-        String head = "오늘의 브리핑";
-        if (data.openTotal >= 0) head += "  ·  진행 " + data.openTotal;
-        if (data.blockedTotal > 0) head += " · 막힘 " + data.blockedTotal;
-        c.drawText(head, left, y, text);
+        String title = "오늘의 브리핑";
+        if (data.openTotal >= 0) title += "  ·  진행 " + data.openTotal;
+        if (data.blockedTotal > 0) title += " · 막힘 " + data.blockedTotal;
+        c.drawText(title, left, y, text);
         y += 5f * u;
         text.setTextSize(2.7f * u);
         for (int i = 0; i < nb; i++) {
