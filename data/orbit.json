@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T18:10:00+09:00",
+  "updated": "2026-12-10T18:25:00+09:00",
   "projects": [
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 14
+      "open": 8
     },
     {
       "name": "The Scan",
@@ -35,13 +35,13 @@
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 4
+      "open": 2
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 3
+      "open": 1
     }
   ],
   "briefing": [
@@ -52,47 +52,47 @@
   "log": [
     {
       "date": "12.10",
+      "text": "[지시] 2027 사업계획 제출(달성 가능·목표 2단계) 완료",
+      "who": "Claude"
+    },
+    {
+      "date": "12.10",
+      "text": "[지시] 2027 사업계획 제출(달성 가능·목표 2단계) 완료",
+      "who": "Claude"
+    },
+    {
+      "date": "12.10",
       "text": "전사 업무 현황 상시 유지 방식 선택 완료",
       "who": "나"
     },
     {
       "date": "12.10",
-      "text": "[애플] Small Business Program 승인·1.0·이용권 상품 상태 확인 완료",
+      "text": "신한은행 관련 앱 개발 제안 완료",
       "who": "나"
     },
     {
       "date": "12.10",
-      "text": "[애플] iOS 다음 업데이트 묶음 정리 완료",
-      "who": "나"
-    },
-    {
-      "date": "12.10",
-      "text": "[애플] iOS 저장본 한컴오피스·MS Office 호환 확인(구글과 협의) 완료",
-      "who": "나"
-    },
-    {
-      "date": "12.10",
-      "text": "[애플] SBP 15% 승인·전자상거래법 규정 준수 심사 결과 확인 완료",
-      "who": "나"
+      "text": "[지시] 2027 사업계획 제출(달성 가능·목표 2단계) 완료",
+      "who": "Claude"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 23,
+      "open": 14,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 21,
+      "open": 12,
       "blocked": 0
     },
     {
       "f": "3F",
       "name": "Project Hub",
-      "open": 5,
+      "open": 2,
       "blocked": 0
     },
     {
@@ -109,9 +109,9 @@
     }
   ],
   "summary": {
-    "open": 55,
+    "open": 34,
     "blocked": 0,
     "review": 5,
-    "mine": 27
+    "mine": 15
   }
 }
