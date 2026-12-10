@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:16:00+09:00",
+  "updated": "2026-12-10T16:31:00+09:00",
   "projects": [
     {
       "name": "Today's Diet",
@@ -17,7 +17,7 @@
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 1
+      "open": 2
     },
     {
       "name": "The Radar",
@@ -41,30 +41,30 @@
       "name": "Work Orbit",
       "orbit": 1,
       "a0": 3.6,
-      "open": 0
+      "open": 1
     },
     {
       "name": "New Ventures",
       "orbit": 2,
       "a0": 5.2,
-      "open": 1
+      "open": 2
     },
     {
       "name": "Sisa Eco ver.en",
       "orbit": 2,
       "a0": 3.6,
-      "open": 0
+      "open": 1
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 1
+      "open": 2
     }
   ],
   "briefing": [
     "최근 일지 12.10 · 더레이더 — 사이트 4차 보완수정",
-    "진행 중 11건 · 할 일 11건 · 전체 완료 238/283",
+    "진행 중 11건 · 할 일 11건 · 전체 완료 238/288",
     "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 없음"
   ],
