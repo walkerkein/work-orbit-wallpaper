@@ -33,7 +33,7 @@ public class MainActivity extends Activity {
 
         TextView title = new TextView(this);
         title.setText("WORK ORBIT");
-        title.setTextColor(Color.rgb(255, 163, 107));
+        title.setTextColor(Color.rgb(95, 225, 255));
         title.setTextSize(22);
         title.setLetterSpacing(0.3f);
         title.setGravity(Gravity.CENTER);
@@ -92,6 +92,6 @@ public class MainActivity extends Activity {
         OrbitData d = OrbitData.load(getApplicationContext());
         String when = at == 0 ? "아직 받지 않음"
                 : DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT).format(new Date(at));
-        status.setText("프로젝트 " + d.planets.size() + "개 · 마지막 수신: " + when);
+        status.setText("층 " + d.floors.size() + "개 · 열린 업무 " + Math.max(0, d.openTotal) + "건 · 마지막 수신: " + when);
     }
 }

@@ -22,7 +22,7 @@ public final class OrbitData {
     public static final String DATA_URL =
             "https://raw.githubusercontent.com/walkerkein/work-orbit-wallpaper/main/data/orbit.json";
 
-    static final long FETCH_INTERVAL_MS = 60L * 60L * 1000L; // 1 hour
+    static final long FETCH_INTERVAL_MS = 15L * 60L * 1000L; // 15 minutes (the PC pushes every 15 minutes)
 
     private static final String PREFS = "orbit";
     private static final String KEY_JSON = "json";
@@ -65,7 +65,25 @@ public final class OrbitData {
         }
     }
 
+    /** One floor of the SCANWORKS building (1F..5F): open tasks and blocked tasks. */
+    public static final class Floor {
+        public final String f;
+        public final String name;
+        public final int open;
+        public final int blocked;
+
+        Floor(String f, String name, int open, int blocked) {
+            this.f = f;
+            this.name = name;
+            this.open = open;
+            this.blocked = blocked;
+        }
+    }
+
     public final List<Planet> planets = new ArrayList<>();
+    public final List<Floor> floors = new ArrayList<>();
+    public int openTotal = -1;
+    public int blockedTotal = -1;
     public final List<String> briefing = new ArrayList<>();
     public final List<LogItem> log = new ArrayList<>();
     public String nextTitle = "";
@@ -85,6 +103,19 @@ public final class OrbitData {
                     d.planets.add(new Planet(p.optString("name", "?"), orbit,
                             (float) p.optDouble("a0", i), p.optInt("open", 0)));
                 }
+            }
+            JSONArray fl = o.optJSONArray("floors");
+            if (fl != null) {
+                for (int i = 0; i < fl.length(); i++) {
+                    JSONObject f = fl.getJSONObject(i);
+                    d.floors.add(new Floor(f.optString("f", ""), f.optString("name", ""),
+                            f.optInt("open", 0), f.optInt("blocked", 0)));
+                }
+            }
+            JSONObject sm = o.optJSONObject("summary");
+            if (sm != null) {
+                d.openTotal = sm.optInt("open", -1);
+                d.blockedTotal = sm.optInt("blocked", -1);
             }
             JSONArray br = o.optJSONArray("briefing");
             if (br != null) {

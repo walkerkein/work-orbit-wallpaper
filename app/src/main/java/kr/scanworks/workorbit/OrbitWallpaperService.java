@@ -9,10 +9,10 @@ import android.view.SurfaceHolder;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-/** Live wallpaper: draws the orbit only while visible, about 20 frames per second. */
+/** Live wallpaper: draws the SCANWORKS building only while visible, about 10 frames per second. */
 public class OrbitWallpaperService extends WallpaperService {
 
-    private static final long FRAME_MS = 50L;
+    private static final long FRAME_MS = 100L;
     private static final long RETRY_MS = 10L * 60L * 1000L;
 
     @Override
@@ -23,7 +23,7 @@ public class OrbitWallpaperService extends WallpaperService {
     private final class OrbitEngine extends Engine {
         private final Handler handler = new Handler(Looper.getMainLooper());
         private final ExecutorService io = Executors.newSingleThreadExecutor();
-        private final OrbitRenderer renderer = new OrbitRenderer();
+        private BuildingRenderer renderer;
         private volatile OrbitData data;
         private boolean visible;
         private boolean fetching;
@@ -36,6 +36,7 @@ public class OrbitWallpaperService extends WallpaperService {
         public void onCreate(SurfaceHolder holder) {
             super.onCreate(holder);
             data = OrbitData.load(getApplicationContext());
+            renderer = new BuildingRenderer(getApplicationContext());
         }
 
         @Override
@@ -67,6 +68,7 @@ public class OrbitWallpaperService extends WallpaperService {
         public void onDestroy() {
             handler.removeCallbacks(frame);
             io.shutdownNow();
+            if (renderer != null) renderer.release();
             super.onDestroy();
         }
 
@@ -87,7 +89,7 @@ public class OrbitWallpaperService extends WallpaperService {
 
         private void drawFrame() {
             SurfaceHolder holder = getSurfaceHolder();
-            if (width > 0 && height > 0) {
+            if (width > 0 && height > 0 && renderer != null) {
                 Canvas c = null;
                 try {
                     c = holder.lockHardwareCanvas();
