@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:51:00+09:00",
+  "updated": "2026-12-10T17:33:00+09:00",
   "projects": [
     {
       "name": "SCAN",
@@ -45,9 +45,8 @@
     }
   ],
   "briefing": [
-    "최근 일지 없음",
-    "진행 중 0건 · 할 일 0건 · 전체 완료 0/0",
-    "검수 대기 0건",
+    "막힌 업무 없음",
+    "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 없음"
   ],
   "log": [
@@ -76,5 +75,43 @@
       "text": "[애플] SBP 15% 승인·전자상거래법 규정 준수 심사 결과 확인 완료",
       "who": "나"
     }
-  ]
+  ],
+  "floors": [
+    {
+      "f": "1F",
+      "name": "Media",
+      "open": 20,
+      "blocked": 0
+    },
+    {
+      "f": "2F",
+      "name": "App Service",
+      "open": 17,
+      "blocked": 0
+    },
+    {
+      "f": "3F",
+      "name": "Project Hub",
+      "open": 3,
+      "blocked": 0
+    },
+    {
+      "f": "4F",
+      "name": "Advisory",
+      "open": 0,
+      "blocked": 0
+    },
+    {
+      "f": "5F",
+      "name": "HQ",
+      "open": 3,
+      "blocked": 0
+    }
+  ],
+  "summary": {
+    "open": 43,
+    "blocked": 0,
+    "review": 5,
+    "mine": 27
+  }
 }
