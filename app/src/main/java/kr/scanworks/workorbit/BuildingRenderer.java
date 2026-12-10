@@ -12,7 +12,6 @@ import android.graphics.RectF;
 import android.graphics.Typeface;
 
 import java.io.InputStream;
-import java.time.LocalDateTime;
 
 /**
  * Draws the SCANWORKS building (design A, front isometric).
@@ -25,7 +24,6 @@ final class BuildingRenderer {
     private static final int RED = Color.rgb(255, 90, 74);
     private static final int TXT = Color.rgb(232, 242, 251);
     private static final int SUB = Color.rgb(143, 182, 200);
-    private static final String[] WD = {"월", "화", "수", "목", "금", "토", "일"};
     private static final String[] FLOOR_NAMES = {"Media", "App Service", "Project Hub", "Advisory", "HQ"};
 
     /** Positions measured in the 3D scene, as fractions of the image (x, y). Floors bottom to top. */
@@ -185,27 +183,7 @@ final class BuildingRenderer {
             drawLabel(c, w, u, i, floor(data, i));
         }
 
-        // clock and date line
-        LocalDateTime now = LocalDateTime.now();
-        float left = (tall ? 6f : 6.5f) * u;
-        float top = (tall ? 15f : 12f) * u;
-        text.setTypeface(Typeface.create("sans-serif-light", Typeface.NORMAL));
-        text.setTextAlign(Paint.Align.LEFT);
-        text.setTextSize(15f * u);
-        text.setColor(TXT);
-        text.setShadowLayer(2.5f * u, 0, 0, withAlpha(CY, 110));
-        c.drawText(String.format("%02d:%02d", now.getHour(), now.getMinute()), left, top, text);
-        text.setShadowLayer(0, 0, 0, 0);
-        text.setTypeface(Typeface.DEFAULT);
-        text.setTextSize(3.3f * u);
-        text.setColor(SUB);
-        StringBuilder sb = new StringBuilder();
-        sb.append(now.getMonthValue()).append("월 ").append(now.getDayOfMonth()).append("일 ")
-                .append(WD[now.getDayOfWeek().getValue() - 1]).append("요일");
-        if (data.openTotal >= 0) sb.append(" · 진행 ").append(data.openTotal);
-        if (data.blockedTotal > 0) sb.append(" · 막힘 ").append(data.blockedTotal);
-        c.drawText(sb.toString(), left, top + 6f * u, text);
-
+        // no clock: the phone already shows one (12/10)
         drawBriefing(c, w, h, u, tall, data);
     }
 
@@ -263,15 +241,18 @@ final class BuildingRenderer {
         float lh = 4.2f * u;
         float left = (tall ? 6f : 6.5f) * u;
         float colW = tall ? w - 2 * left : Math.min(w * 0.5f, 60f * u);
-        // above the lock-screen shortcuts on the cover screen
-        float bottom = tall ? h * 0.88f : h * 0.93f;
+        // keep clear of the page dots, dock icons and navigation bar (checked on the Fold, 12/10)
+        float bottom = tall ? h * 0.78f : h * 0.80f;
         float y = bottom - nb * lh - 5f * u;
 
         text.setTypeface(Typeface.DEFAULT);
         text.setTextAlign(Paint.Align.LEFT);
         text.setTextSize(2.9f * u);
         text.setColor(CY);
-        c.drawText("오늘의 브리핑", left, y, text);
+        String head = "오늘의 브리핑";
+        if (data.openTotal >= 0) head += "  ·  진행 " + data.openTotal;
+        if (data.blockedTotal > 0) head += " · 막힘 " + data.blockedTotal;
+        c.drawText(head, left, y, text);
         y += 5f * u;
         text.setTextSize(2.7f * u);
         for (int i = 0; i < nb; i++) {
