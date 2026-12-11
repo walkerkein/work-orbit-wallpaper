@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:15:00+09:00",
+  "updated": "2026-12-11T21:00:00+09:00",
   "projects": [
     {
       "name": "SCAN",
@@ -86,7 +86,7 @@
     {
       "f": "2F",
       "name": "App Service",
-      "open": 15,
+      "open": 16,
       "blocked": 0
     },
     {
@@ -109,7 +109,7 @@
     }
   ],
   "summary": {
-    "open": 43,
+    "open": 44,
     "blocked": 1,
     "review": 6,
     "mine": 17
