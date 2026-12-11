@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T21:00:00+09:00",
+  "updated": "2026-12-11T21:15:00+09:00",
   "projects": [
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 10
+      "open": 11
     },
     {
       "name": "The Scan",
@@ -80,7 +80,7 @@
     {
       "f": "1F",
       "name": "Media",
-      "open": 18,
+      "open": 19,
       "blocked": 1
     },
     {
@@ -109,7 +109,7 @@
     }
   ],
   "summary": {
-    "open": 44,
+    "open": 45,
     "blocked": 1,
     "review": 6,
     "mine": 17
