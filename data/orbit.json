@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:45:00+09:00",
+  "updated": "2026-12-12T10:00:00+09:00",
   "projects": [
     {
       "name": "SCAN",
@@ -23,7 +23,7 @@
       "name": "New Ventures",
       "orbit": 2,
       "a0": 5.2,
-      "open": 4
+      "open": 3
     },
     {
       "name": "The Pin",
@@ -52,6 +52,11 @@
   "log": [
     {
       "date": "12.12",
+      "text": "22편 감과 홍시(위석) 제작·예약 — 대표 청취 확인 대기 완료",
+      "who": "Claude"
+    },
+    {
+      "date": "12.12",
       "text": "2027 사업계획 수합·전사 취합 보고 완료",
       "who": "Claude"
     },
@@ -69,18 +74,13 @@
       "date": "12.12",
       "text": "21편 걷기만으로는 부족한 근력 운동 제작·예약 업로드 (12/13 08:00 롱폼 VkOP0SFQI-0, 08:30 쇼츠 DZDQirUTgWU) 완료",
       "who": "Claude"
-    },
-    {
-      "date": "12.11",
-      "text": "오늘의식단 iOS 심사 통과·홍보 준비",
-      "who": "Claude"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 16,
+      "open": 15,
       "blocked": 0
     },
     {
@@ -104,12 +104,12 @@
     {
       "f": "5F",
       "name": "HQ",
-      "open": 5,
+      "open": 4,
       "blocked": 0
     }
   ],
   "summary": {
-    "open": 42,
+    "open": 40,
     "blocked": 0,
     "review": 4,
     "mine": 14
