@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:45:00+09:00",
+  "updated": "2026-12-13T22:49:00+09:00",
   "projects": [
     {
       "name": "SCAN",
@@ -57,36 +57,36 @@
     },
     {
       "date": "12.13",
+      "text": "사진 DB 2차 보완수정 완료",
+      "who": "Claude"
+    },
+    {
+      "date": "12.13",
       "text": "더레이더 — 사진 자동 첨부 1차 보완수정",
       "who": "Claude"
     },
     {
       "date": "12.12",
-      "text": "[지시] 07:00 비서실장 브리핑 알림 끄기와 표준 기록 규칙 적용 완료",
-      "who": "Claude"
+      "text": "영문판 감수 및 용어집 추가 완료",
+      "who": "나"
     },
     {
       "date": "12.12",
-      "text": "[요청] 조간·AI 업데이트 07:00 브리핑 관리 주체 확인 완료",
-      "who": "Claude"
-    },
-    {
-      "date": "12.12",
-      "text": "22편 감과 홍시(위석) 제작·예약 — 대표 청취 확인 대기 완료",
-      "who": "Claude"
+      "text": "아침 대표 보고 12/12 완료",
+      "who": "나"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 16,
+      "open": 15,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 18,
+      "open": 17,
       "blocked": 0
     },
     {
@@ -109,9 +109,9 @@
     }
   ],
   "summary": {
-    "open": 41,
+    "open": 39,
     "blocked": 0,
     "review": 6,
-    "mine": 16
+    "mine": 14
   }
 }
