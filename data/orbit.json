@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-13T22:49:00+09:00",
+  "updated": "2026-12-13T23:32:00+09:00",
   "projects": [
+    {
+      "name": "Today's Diet",
+      "orbit": 0,
+      "a0": 1.6,
+      "open": 5
+    },
+    {
+      "name": "Wedding Scan",
+      "orbit": 2,
+      "a0": 2,
+      "open": 7
+    },
+    {
+      "name": "OfficeClear",
+      "orbit": 3,
+      "a0": 4.3,
+      "open": 5
+    },
+    {
+      "name": "The Radar",
+      "orbit": 1,
+      "a0": 0.5,
+      "open": 2
+    },
     {
       "name": "SCAN",
       "orbit": 0,
@@ -8,16 +32,16 @@
       "open": 10
     },
     {
-      "name": "The Scan",
-      "orbit": 1,
-      "a0": 0.5,
-      "open": 0
+      "name": "100owl",
+      "orbit": 0,
+      "a0": 0.3,
+      "open": 2
     },
     {
-      "name": "AI Automation",
+      "name": "Work Orbit",
       "orbit": 1,
       "a0": 3.6,
-      "open": 0
+      "open": 1
     },
     {
       "name": "New Ventures",
@@ -26,16 +50,10 @@
       "open": 2
     },
     {
-      "name": "The Pin",
+      "name": "Sisa Eco ver.en",
       "orbit": 2,
-      "a0": 2,
-      "open": 0
-    },
-    {
-      "name": "OfficeClear",
-      "orbit": 3,
-      "a0": 4.3,
-      "open": 5
+      "a0": 3.6,
+      "open": 2
     },
     {
       "name": "Senior Portal",
@@ -46,10 +64,20 @@
   ],
   "briefing": [
     "막힌 업무 없음",
-    "검수 대기 6건 · 제안서·발표 자료 법인 정보 반영 외",
+    "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 D+2 · [보고] 2027 사업계획 전사 취합안(1차)"
   ],
   "log": [
+    {
+      "date": "12.13",
+      "text": "🔁 블로그 자동생성내역 입력 완료",
+      "who": "나"
+    },
+    {
+      "date": "12.13",
+      "text": "23편 건강검진 제작·12/15 예약 업로드 완료",
+      "who": "Claude"
+    },
     {
       "date": "12.13",
       "text": "사진 자동 첨부 1차 보완수정 완료",
@@ -64,23 +92,13 @@
       "date": "12.13",
       "text": "더레이더 — 사진 자동 첨부 1차 보완수정",
       "who": "Claude"
-    },
-    {
-      "date": "12.12",
-      "text": "영문판 감수 및 용어집 추가 완료",
-      "who": "나"
-    },
-    {
-      "date": "12.12",
-      "text": "아침 대표 보고 12/12 완료",
-      "who": "나"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 15,
+      "open": 14,
       "blocked": 0
     },
     {
@@ -109,9 +127,9 @@
     }
   ],
   "summary": {
-    "open": 39,
+    "open": 38,
     "blocked": 0,
-    "review": 6,
-    "mine": 14
+    "review": 5,
+    "mine": 13
   }
 }
