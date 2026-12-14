@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:17:00+09:00",
+  "updated": "2026-12-14T10:02:00+09:00",
   "projects": [
     {
       "name": "Today's Diet",
@@ -47,7 +47,7 @@
       "name": "New Ventures",
       "orbit": 2,
       "a0": 5.2,
-      "open": 2
+      "open": 3
     },
     {
       "name": "Sisa Eco ver.en",
@@ -64,7 +64,7 @@
   ],
   "briefing": [
     "막힌 업무 없음",
-    "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
+    "검수 대기 6건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 D+3 · [보고] 2027 사업계획 전사 취합안(1차)"
   ],
   "log": [
@@ -122,14 +122,14 @@
     {
       "f": "5F",
       "name": "HQ",
-      "open": 3,
+      "open": 4,
       "blocked": 0
     }
   ],
   "summary": {
-    "open": 38,
+    "open": 39,
     "blocked": 0,
-    "review": 5,
-    "mine": 13
+    "review": 6,
+    "mine": 14
   }
 }
