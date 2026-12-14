@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-14T14:02:00+09:00",
+  "updated": "2026-12-14T14:47:00+09:00",
   "projects": [
     {
       "name": "Today's Diet",
       "orbit": 0,
       "a0": 1.6,
-      "open": 6
+      "open": 7
     },
     {
       "name": "Wedding Scan",
       "orbit": 2,
       "a0": 2,
-      "open": 7
+      "open": 8
     },
     {
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 5
+      "open": 7
     },
     {
       "name": "The Radar",
       "orbit": 1,
       "a0": 0.5,
-      "open": 2
+      "open": 3
     },
     {
       "name": "SCAN",
@@ -35,36 +35,36 @@
       "name": "100owl",
       "orbit": 0,
       "a0": 0.3,
-      "open": 2
+      "open": 3
     },
     {
       "name": "Work Orbit",
       "orbit": 1,
       "a0": 3.6,
-      "open": 1
+      "open": 2
     },
     {
       "name": "New Ventures",
       "orbit": 2,
       "a0": 5.2,
-      "open": 3
+      "open": 4
     },
     {
       "name": "Sisa Eco ver.en",
       "orbit": 2,
       "a0": 3.6,
-      "open": 2
+      "open": 3
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 2
+      "open": 3
     }
   ],
   "briefing": [
     "막힌 업무 없음",
-    "검수 대기 7건 · 제안서·발표 자료 법인 정보 반영 외",
+    "검수 대기 8건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 D+3 · [보고] 2027 사업계획 전사 취합안(1차)"
   ],
   "log": [
@@ -98,19 +98,19 @@
     {
       "f": "1F",
       "name": "Media",
-      "open": 14,
+      "open": 16,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 18,
+      "open": 22,
       "blocked": 0
     },
     {
       "f": "3F",
       "name": "Project Hub",
-      "open": 4,
+      "open": 6,
       "blocked": 0
     },
     {
@@ -122,14 +122,14 @@
     {
       "f": "5F",
       "name": "HQ",
-      "open": 4,
+      "open": 6,
       "blocked": 0
     }
   ],
   "summary": {
-    "open": 40,
+    "open": 50,
     "blocked": 0,
-    "review": 7,
+    "review": 8,
     "mine": 15
   }
 }
