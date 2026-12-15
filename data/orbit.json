@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-15T08:17:00+09:00",
+  "updated": "2026-12-15T09:25:00+09:00",
   "projects": [
+    {
+      "name": "Today's Diet",
+      "orbit": 0,
+      "a0": 1.6,
+      "open": 7
+    },
+    {
+      "name": "Wedding Scan",
+      "orbit": 2,
+      "a0": 2,
+      "open": 8
+    },
+    {
+      "name": "OfficeClear",
+      "orbit": 3,
+      "a0": 4.3,
+      "open": 7
+    },
+    {
+      "name": "The Radar",
+      "orbit": 1,
+      "a0": 0.5,
+      "open": 3
+    },
     {
       "name": "SCAN",
       "orbit": 0,
@@ -8,16 +32,16 @@
       "open": 10
     },
     {
-      "name": "The Scan",
-      "orbit": 1,
-      "a0": 0.5,
-      "open": 0
+      "name": "100owl",
+      "orbit": 0,
+      "a0": 0.3,
+      "open": 3
     },
     {
-      "name": "AI Automation",
+      "name": "Work Orbit",
       "orbit": 1,
       "a0": 3.6,
-      "open": 0
+      "open": 2
     },
     {
       "name": "New Ventures",
@@ -26,16 +50,10 @@
       "open": 3
     },
     {
-      "name": "The Pin",
+      "name": "Sisa Eco ver.en",
       "orbit": 2,
-      "a0": 2,
-      "open": 0
-    },
-    {
-      "name": "OfficeClear",
-      "orbit": 3,
-      "a0": 4.3,
-      "open": 7
+      "a0": 3.6,
+      "open": 3
     },
     {
       "name": "Senior Portal",
