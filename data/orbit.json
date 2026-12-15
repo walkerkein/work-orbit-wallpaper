@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T20:32:00+09:00",
+  "updated": "2026-12-15T22:49:00+09:00",
   "projects": [
     {
       "name": "Today's Diet",
@@ -35,7 +35,7 @@
       "name": "100owl",
       "orbit": 0,
       "a0": 0.3,
-      "open": 3
+      "open": 4
     },
     {
       "name": "Work Orbit",
@@ -104,7 +104,7 @@
     {
       "f": "1F",
       "name": "Media",
-      "open": 16,
+      "open": 17,
       "blocked": 0
     },
     {
@@ -133,7 +133,7 @@
     }
   ],
   "summary": {
-    "open": 52,
+    "open": 53,
     "blocked": 0,
     "review": 9,
     "mine": 16
