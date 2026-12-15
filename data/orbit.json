@@ -1,41 +1,41 @@
 {
-  "updated": "2026-12-16T01:02:00+09:00",
+  "updated": "2026-12-16T08:17:00+09:00",
   "projects": [
     {
       "name": "Today's Diet",
       "orbit": 0,
       "a0": 1.6,
-      "open": 7
+      "open": 6
     },
     {
       "name": "Wedding Scan",
       "orbit": 2,
       "a0": 2,
-      "open": 8
+      "open": 7
     },
     {
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 7
+      "open": 5
     },
     {
       "name": "The Radar",
       "orbit": 1,
       "a0": 0.5,
-      "open": 3
+      "open": 2
     },
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 10
+      "open": 9
     },
     {
       "name": "100owl",
       "orbit": 0,
       "a0": 0.3,
-      "open": 3
+      "open": 2
     },
     {
       "name": "Work Orbit",
@@ -53,13 +53,13 @@
       "name": "Sisa Eco ver.en",
       "orbit": 2,
       "a0": 3.6,
-      "open": 3
+      "open": 2
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 3
+      "open": 2
     },
     {
       "name": "KimandU VYVA",
@@ -81,6 +81,11 @@
     },
     {
       "date": "12.15",
+      "text": "아침 대표 보고 12/15 완료",
+      "who": "나"
+    },
+    {
+      "date": "12.15",
       "text": "25편 겨울 목욕 히트쇼크 제작·12/17 예약 업로드 완료",
       "who": "Claude"
     },
@@ -93,30 +98,25 @@
       "date": "12.15",
       "text": "스캔웍스 홈페이지 영문판 방식 결정",
       "who": "Claude"
-    },
-    {
-      "date": "12.14",
-      "text": "아침 대표 보고 12/14 완료",
-      "who": "나"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 16,
+      "open": 13,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 22,
+      "open": 18,
       "blocked": 0
     },
     {
       "f": "3F",
       "name": "Project Hub",
-      "open": 9,
+      "open": 7,
       "blocked": 0
     },
     {
@@ -133,7 +133,7 @@
     }
   ],
   "summary": {
-    "open": 52,
+    "open": 43,
     "blocked": 0,
     "review": 9,
     "mine": 16
