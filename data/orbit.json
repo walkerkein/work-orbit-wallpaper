@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-17T01:13:00+09:00",
+  "updated": "2026-12-17T13:18:00+09:00",
   "projects": [
-    {
-      "name": "Today's Diet",
-      "orbit": 0,
-      "a0": 1.6,
-      "open": 6
-    },
-    {
-      "name": "Wedding Scan",
-      "orbit": 2,
-      "a0": 2,
-      "open": 7
-    },
-    {
-      "name": "OfficeClear",
-      "orbit": 3,
-      "a0": 4.3,
-      "open": 5
-    },
-    {
-      "name": "The Radar",
-      "orbit": 1,
-      "a0": 0.5,
-      "open": 2
-    },
     {
       "name": "SCAN",
       "orbit": 0,
@@ -32,16 +8,16 @@
       "open": 6
     },
     {
-      "name": "100owl",
-      "orbit": 0,
-      "a0": 0.3,
-      "open": 2
+      "name": "The Scan",
+      "orbit": 1,
+      "a0": 0.5,
+      "open": 0
     },
     {
-      "name": "Work Orbit",
+      "name": "AI Automation",
       "orbit": 1,
       "a0": 3.6,
-      "open": 2
+      "open": 0
     },
     {
       "name": "New Ventures",
@@ -50,21 +26,21 @@
       "open": 2
     },
     {
-      "name": "Sisa Eco ver.en",
+      "name": "The Pin",
       "orbit": 2,
-      "a0": 3.6,
-      "open": 2
+      "a0": 2,
+      "open": 0
+    },
+    {
+      "name": "OfficeClear",
+      "orbit": 3,
+      "a0": 4.3,
+      "open": 5
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 2
-    },
-    {
-      "name": "KimandU VYVA",
-      "orbit": 3,
-      "a0": 2.7,
       "open": 2
     }
   ],
@@ -76,27 +52,27 @@
   "log": [
     {
       "date": "12.16",
+      "text": "[전달] 광고 측정 코드 준비 요청: Meta SDK·이벤트 3개·ATT/SKAdNetwork (공통마케팅 → 오늘의식단) 완료",
+      "who": "Claude"
+    },
+    {
+      "date": "12.16",
+      "text": "오늘의식단 구글 플레이 홍보 초안 검수 (등록정보·광고 문구·영상 10편·계정 설정) 완료",
+      "who": "나"
+    },
+    {
+      "date": "12.16",
+      "text": "아침 대표 보고 12/16 완료",
+      "who": "나"
+    },
+    {
+      "date": "12.16",
       "text": "[결정] VYVA 건 스캔웍스 역할·결과물·마감 확정 완료",
       "who": "나"
     },
     {
       "date": "12.16",
       "text": "오너 기사 늘리기 C안(묶기·채점 보완) 서버 반영 완료",
-      "who": "Claude"
-    },
-    {
-      "date": "12.16",
-      "text": "[보고] 주간 성장 점검 12/14 완료",
-      "who": "나"
-    },
-    {
-      "date": "12.16",
-      "text": "26편 겨울 밤 가려움 제작·12/18 예약 업로드 완료",
-      "who": "Claude"
-    },
-    {
-      "date": "12.16",
-      "text": "사진첩 핵심 이름 찾기·429 대응·로그 키 가리기 diff 반영 (승인 대기) 완료",
       "who": "Claude"
     }
   ],
@@ -110,7 +86,7 @@
     {
       "f": "2F",
       "name": "App Service",
-      "open": 18,
+      "open": 16,
       "blocked": 0
     },
     {
@@ -133,9 +109,9 @@
     }
   ],
   "summary": {
-    "open": 38,
+    "open": 36,
     "blocked": 0,
     "review": 6,
-    "mine": 12
+    "mine": 11
   }
 }
