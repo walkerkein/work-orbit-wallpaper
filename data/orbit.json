@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:31:00+09:00",
+  "updated": "2026-12-17T17:01:00+09:00",
   "projects": [
     {
       "name": "SCAN",
@@ -51,6 +51,11 @@
   ],
   "log": [
     {
+      "date": "12.17",
+      "text": "28편 전기장판 저온화상 12/20 예약 업로드 완료",
+      "who": "Claude"
+    },
+    {
       "date": "12.16",
       "text": "[전달] 광고 측정 코드 준비 요청: Meta SDK·이벤트 3개·ATT/SKAdNetwork (공통마케팅 → 오늘의식단) 완료",
       "who": "Claude"
@@ -69,18 +74,13 @@
       "date": "12.16",
       "text": "[결정] VYVA 건 스캔웍스 역할·결과물·마감 확정 완료",
       "who": "나"
-    },
-    {
-      "date": "12.16",
-      "text": "오너 기사 늘리기 C안(묶기·채점 보완) 서버 반영 완료",
-      "who": "Claude"
     }
   ],
   "floors": [
     {
       "f": "1F",
       "name": "Media",
-      "open": 11,
+      "open": 12,
       "blocked": 1
     },
     {
@@ -109,7 +109,7 @@
     }
   ],
   "summary": {
-    "open": 37,
+    "open": 38,
     "blocked": 1,
     "review": 6,
     "mine": 12
