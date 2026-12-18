@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:31:00+09:00",
+  "updated": "2026-12-18T17:01:00+09:00",
   "projects": [
     {
       "name": "SCAN",
@@ -80,7 +80,7 @@
     {
       "f": "1F",
       "name": "Media",
-      "open": 11,
+      "open": 12,
       "blocked": 0
     },
     {
@@ -109,7 +109,7 @@
     }
   ],
   "summary": {
-    "open": 34,
+    "open": 35,
     "blocked": 0,
     "review": 4,
     "mine": 8
