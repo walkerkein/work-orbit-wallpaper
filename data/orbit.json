@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23T08:47:00+09:00",
+  "updated": "2026-12-23T10:02:00+09:00",
   "projects": [
     {
       "name": "SCAN",
       "orbit": 0,
       "a0": 3.4,
-      "open": 7
+      "open": 5
     },
     {
       "name": "The Scan",
@@ -35,44 +35,44 @@
       "name": "OfficeClear",
       "orbit": 3,
       "a0": 4.3,
-      "open": 4
+      "open": 0
     },
     {
       "name": "Senior Portal",
       "orbit": 3,
       "a0": 1.1,
-      "open": 2
+      "open": 0
     }
   ],
   "briefing": [
     "막힌 업무 없음",
-    "검수 대기 5건 · 제안서·발표 자료 법인 정보 반영 외",
+    "검수 대기 4건 · 제안서·발표 자료 법인 정보 반영 외",
     "다음 마감 D+12 · [보고] 2027 사업계획 전사 취합안(1차)"
   ],
   "log": [
     {
-      "date": "12.22",
-      "text": "아침 대표 보고 12/22 완료",
-      "who": "나"
-    },
-    {
-      "date": "12.22",
-      "text": "자동 발행 7차 보완수정 완료",
+      "date": "12.23",
+      "text": "[지시] 현황판 표준 기록 규칙 적용 완료",
       "who": "Claude"
     },
     {
-      "date": "12.22",
-      "text": "검색 노출 4차 보완수정 완료",
+      "date": "12.23",
+      "text": "[지시] 현황판 표준 기록 규칙 적용 완료",
       "who": "Claude"
     },
     {
-      "date": "12.22",
-      "text": "[새 프로젝트] 랭킹 유튜브 '줄세워봄' 채널명 확정",
+      "date": "12.23",
+      "text": "[지시] 현황판 표준 기록 규칙 적용 완료",
       "who": "Claude"
     },
     {
-      "date": "12.22",
-      "text": "더레이더 — 자동 발행 7차 보완수정",
+      "date": "12.23",
+      "text": "[지시] 현황판 표준 기록 규칙 적용 완료",
+      "who": "Claude"
+    },
+    {
+      "date": "12.23",
+      "text": "[지시] 현황판 표준 기록 규칙 적용 완료",
       "who": "Claude"
     }
   ],
@@ -80,19 +80,19 @@
     {
       "f": "1F",
       "name": "Media",
-      "open": 13,
+      "open": 6,
       "blocked": 0
     },
     {
       "f": "2F",
       "name": "App Service",
-      "open": 16,
+      "open": 8,
       "blocked": 0
     },
     {
       "f": "3F",
       "name": "Project Hub",
-      "open": 4,
+      "open": 0,
       "blocked": 0
     },
     {
@@ -104,14 +104,14 @@
     {
       "f": "5F",
       "name": "HQ",
-      "open": 4,
+      "open": 2,
       "blocked": 0
     }
   ],
   "summary": {
-    "open": 37,
+    "open": 16,
     "blocked": 0,
-    "review": 5,
-    "mine": 10
+    "review": 4,
+    "mine": 9
   }
 }
